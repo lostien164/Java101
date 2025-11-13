@@ -1,0 +1,81 @@
+                                JAVA101
+
+                                YORUM SATIRLARI
+1. /**..*/
+>>Cogu zaman uygulamalarin raporlarinin olusturulmasi gerekir.Kod yazildiktan
+sonra kodun icine yazilan aciklamalardan bir belge olusturan bu belgeyi raporun sonuna
+eklemek programcinin yükünü hafifletir.
+
+>> /**..*/ arasina yazilan aciklamalar bir takim özel etiketler icerebilir.
+>>Kod ici belgeleme,bu etiketleri taniyan ve etiketlerdem faydalanarak belge üreten
+bir aracin yardimi ile belgeye dönüsebilmektedir.
+
+**Bu sekilde yazilan aciklama satirlarina "Javadoc" denir:
+
+Bazi örnekler;
+
+  @author  --> class'i yazan kisi >> @author hunafdalmis
+  @param   --> degiskenler,degisken tipleri ve bu degiskenlerin aciklamalari  >>  @param degisken - aciklama
+  @since   --> metodun olusturulma tarihi  >> @since 3.11.2025   vb. bir sürü farkli sey vardir.
+
+/**
+* @author Hunaf Dalmis - 3.Nov.2025
+*/
+
+public class AciklamaSatiriOrnegi{
+/**
+* Verilen sayinin karekökünü bularak döndürür.
+* Sayinin sifirdan kücük olmadigini varsayar.
+*
+* @param sayi karekökü alinacak sayi
+* @return sayinin karekökü
+*/
+ public double karekok(double sayi){
+    double kkok = 0;
+    // burada karekök bulma algoritmasinin calistigini kabul edelim.
+    return kkok;
+ }
+}
+                                   DEGISKENLER
+
+>> Her yazilim dilinde oldugu gibi Java'da da degisken türleri vardir.Bunlar;
+
+    1. Byte ---> 8 bit uzunlugundadir. Max. 127, min. -128 degerleri arasinda deger alir.
+    2. Short ---> 16 bit uzunlugundadir. Max. 32767 , min. -32768 degerleri arasinda deger alir.
+    3. Integer --> 32 bit uzunlugundadir. Max. 2147483647 , min. -2147483648 arasinda deger alir.En cok tercih edilen veri tipidir,cünkü optimize uzunluktadir.
+    4. Long ---> 64 bit uzunlugundadir. Max.  9,223,372,036,854,775,807 , min. -9,223,372,036,854,775,808 arasinda deger alir.Integer'in yetersiz oldugu yerlerde kullanilir.
+    5. Float ---> 32 bit uzunlugunda ve ondalikli sayilari tanimlamak icin kullanilir. (1.4 < 10^-45) ile (3.4 x 10^38) araliginda bir deger tanimlanabilir.
+                  >> Icerisine yazilan tam sayilari bile ondalikli olarak algilar.Float'i double'dan ayirmak icin,float tanimladiktan sonra "f" veya "F" hemen bitisiginde yazilmalidir.
+    6.Double ---> 64 bit uzunlugunda ve ondalikli sayilari tanimlamada kullanilir. (4.9 x 10^-324) ile (1.8 x 10^308) araliginda tanimlanabilir.Üst düzey matematiksel islemlerde kullanilir.
+
+  DOUBLE MI? FLOAT MI?
+* Double tipi, yüksek duyarlilik ve hassas matematiksel islemlerde kullanilir.
+* Float; basittir,hizlidir ve bellekte daha az yer tutar.
+* Double, daha yavas ve fazla yer kaplar.
+* Java hassas matematiksel islemler,örnegin: sinüs-kosinüs fonksiyonlari icin "double" tipi deger döndürür.
+
+  **CHAR & BOOLEAN**
+        char c1 = 'J';
+        char c2 = 'A';
+        char c3 = 'V';
+        char c4 = 'A';
+        System.out.println("" + c1 + c2 + c3 + c4);  >> Eger burada "" kullanilmazsa tanimlanan char degerlerinin sayi karsiliklari toplanacaktir ve sonuc bir sayi olacaktir.
+
+>> Diger dillere göre char Java'da 16 bit'tir.
+>> Char veri tipleri birleserek 'String' sinifindan bir yapiya dönüsür.
+>> Boolean,mantiksal degerleri saklamak icin kullanilir.
+>> Boolean, genellikle 'kosul' ve 'döngü' islemlerinde,kontrol amacli olarak kullanilir.
+
+
+  **TEMEL OPERATÖRLER
+>>Temel operatörler ile;
+    1.aritmetik islemler(matematiksel op.)
+    2.verileri kiyaslama(iliskisel op.)
+    3.degiskenlerin degerlerini degistirme(atama op.) vb. islemleri yapmak mümkündür.
+
+>>Java'daki operatörler:
+    1-Atama Op.
+    2-Aritmetik Op.
+    3-Iliskisel ve Esitlik Op.
+    4-Kosul Op.
+    5-Mantiksal Op.
